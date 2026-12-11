@@ -1,246 +1,254 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>T&amp;W LLC — T&amp;W合同会社 | Mobile Productivity Software</title>
-  <meta name="description" content="T&W LLC (T&W合同会社) designs and develops mobile productivity software, including the Fino Office suite for iOS.">
-  <style>
-    :root {
-      --bg: #0b1120;
-      --surface: #111827;
-      --surface-soft: rgba(30, 41, 59, 0.65);
-      --border: rgba(148, 163, 184, 0.18);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #14b8a6;
-      --accent-soft: rgba(20, 184, 166, 0.14);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", sans-serif;
-      background: radial-gradient(circle at top right, #134e4a 0%, #0b1120 42%, #020617 100%);
-      color: var(--text);
-      line-height: 1.7;
-      min-height: 100vh;
-    }
-    a { color: #5eead4; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { max-width: 920px; margin: 0 auto; padding: 40px 20px 72px; }
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 48px;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-weight: 700;
-      font-size: 1.15rem;
-      letter-spacing: 0.02em;
-    }
-    .logo-badge {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #0f766e, #14b8a6);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 0.9rem;
-      color: #fff;
-      box-shadow: 0 6px 18px rgba(20, 184, 166, 0.25);
-    }
-    nav { display: flex; gap: 20px; font-size: 0.92rem; color: var(--muted); }
-    nav a { color: var(--muted); }
-    nav a:hover { color: var(--text); text-decoration: none; }
-    .hero { margin-bottom: 52px; }
-    .pill {
-      display: inline-block;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: #5eead4;
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    h1 {
-      font-size: clamp(1.9rem, 4.5vw, 2.8rem);
-      line-height: 1.25;
-      margin: 0 0 16px;
-      letter-spacing: -0.02em;
-    }
-    .lead {
-      color: var(--muted);
-      font-size: 1.04rem;
-      max-width: 700px;
-      margin: 0;
-    }
-    .section { margin-bottom: 48px; }
-    .section h2 {
-      font-size: 1.25rem;
-      margin: 0 0 16px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-    .card {
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-    }
-    .products {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 16px;
-    }
-    .product-card {
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-    }
-    .product-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
-    .product-card p { margin: 0; font-size: 0.9rem; color: var(--muted); }
-    .tag {
-      display: inline-block;
-      margin-top: 10px;
-      font-size: 0.78rem;
-      padding: 2px 9px;
-      border-radius: 999px;
-      background: rgba(148, 163, 184, 0.14);
-      color: #cbd5e1;
-    }
-    table { width: 100%; border-collapse: collapse; }
-    th, td {
-      text-align: left;
-      padding: 12px 8px;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.94rem;
-      vertical-align: top;
-    }
-    th { width: 32%; color: var(--muted); font-weight: 600; }
-    tr:last-child th, tr:last-child td { border-bottom: none; }
-    footer {
-      margin-top: 56px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.86rem;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-  </style>
+  <title>T&amp;W合同会社 | モバイル生産性ソフトウェアの企画・開発</title>
+  <meta name="description" content="T&W合同会社は、iPhone・iOS向けオフィスアプリ「Fino Office」をはじめとするモバイル生産性ソフトウェアの企画・開発・運営を行っています。">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="alternate" hreflang="ja" href="https://tandw-llc.com/">
+  <link rel="alternate" hreflang="en" href="https://tandw-llc.com/en/">
+  <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <span class="logo-badge">T&amp;W</span>
-        <span>T&amp;W LLC / T&amp;W合同会社</span>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <img class="brand-mark" src="./assets/tw-mark.svg" alt="T&W ロゴ">
+        <span>T&amp;W合同会社</span>
+      </a>
+      <div class="nav-group">
+        <nav class="nav-links" aria-label="メインメニュー">
+          <a href="#philosophy">方針</a>
+          <a href="#products">プロダクト</a>
+          <a href="#business">事業内容</a>
+          <a href="#company">会社概要</a>
+          <a href="#contact">お問い合わせ</a>
+        </nav>
+        <div class="lang-switch" aria-label="言語切替">
+          <span class="active" aria-current="page">JP</span>
+          <a href="./en/" hreflang="en">EN</a>
+        </div>
       </div>
-      <nav>
-        <a href="#products">Products</a>
-        <a href="#company">Company</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
+    </div>
+  </header>
 
+  <main>
     <section class="hero">
-      <div class="pill">Tokyo, Japan &middot; Mobile Software Studio</div>
-      <h1>Precision Productivity Tools Built for Modern Mobile Workflows.</h1>
-      <p class="lead">
-        T&amp;W LLC (T&amp;W合同会社) plans, designs, and develops native mobile productivity applications and cloud-connected office utilities, led by the <strong>Fino Office</strong> suite for iOS.
-      </p>
-    </section>
-
-    <section id="products" class="section">
-      <h2>Products &amp; Services / 事業・プロダクト</h2>
-      <div class="products">
-        <div class="product-card">
-          <h3>FinoSheet</h3>
-          <p>One-handed virtual trackpad spreadsheet for iPhone with Excel-compatible formulas, Google Sheets, and Microsoft 365 Excel sync.</p>
-          <span class="tag">iOS &middot; Flagship</span>
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>東京都千代田区のソフトウェアスタジオ</span>
+          </div>
+          <h1>日々の実務に、<br>指先で完結する道具を。</h1>
+          <p class="hero-lead">
+            T&amp;W合同会社は、移動中や現場でもパソコンを開かずに仕事を前に進められる、モバイル生産性ソフトウェアを企画・開発・運営しています。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">自社プロダクトを見る</a>
+            <a class="btn btn-secondary" href="#contact">お問い合わせ</a>
+          </div>
         </div>
-        <div class="product-card">
-          <h3>FinoSlide</h3>
-          <p>Precision pointer slide editor designed for fast one-handed mobile deck adjustments and presentation review.</p>
-          <span class="tag">iOS &middot; Fino Office</span>
-        </div>
-        <div class="product-card">
-          <h3>FinoPDF &amp; FinoDoc</h3>
-          <p>Focused mobile document and PDF utilities built around accurate cursor control and clean workflows.</p>
-          <span class="tag">iOS &middot; Fino Office</span>
+        <div class="hero-emblem" aria-hidden="true">
+          <img src="./assets/tw-mark.svg" alt="">
+          <div>
+            <div class="hero-emblem-name">T &amp; W</div>
+            <div class="hero-emblem-sub">合同会社</div>
+          </div>
         </div>
       </div>
-      <p style="margin-top: 16px; font-size: 0.92rem; color: var(--muted);">
-        Product documentation, support &amp; privacy policy:
-        <a href="https://finooffice.github.io/" target="_blank" rel="noopener">finooffice.github.io</a>
-        &nbsp;|&nbsp;
-        <a href="https://finooffice.github.io/privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>
-        &nbsp;|&nbsp;
-        <a href="https://finooffice.github.io/support.html" target="_blank" rel="noopener">Support</a>
-      </p>
     </section>
 
-    <section id="company" class="section">
-      <h2>Company Overview / 会社概要</h2>
-      <div class="card">
-        <table>
-          <tr>
-            <th>Company Name / 商号</th>
-            <td>T&amp;W LLC（T&amp;W合同会社）</td>
-          </tr>
-          <tr>
-            <th>Representative / 代表社員</th>
-            <td>Taiga Kato（加藤 大雅）</td>
-          </tr>
-          <tr>
-            <th>Location / 所在地</th>
-            <td>Chiyoda-ku, Tokyo, Japan（東京都千代田区）</td>
-          </tr>
-          <tr>
-            <th>Business / 事業内容</th>
-            <td>Planning, design, development, and operation of iOS / web productivity software and digital services.<br>スマートフォン向け生産性アプリおよびデジタルサービスの企画・開発・運営</td>
-          </tr>
-          <tr>
-            <th>Corporate Number / 法人番号</th>
-            <td>6010003049383</td>
-          </tr>
-        </table>
+    <section id="philosophy">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-label">ものづくりの方針</div>
+          <h2>小さくて速い、現場で本当に使える道具をつくる</h2>
+          <p class="section-desc">
+            多機能さよりも「片手で迷わず終わらせられること」を最優先に設計しています。
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="principle-card">
+            <div class="principle-num">01</div>
+            <h3>片手で完結する操作設計</h3>
+            <p>画面下部の親指エリアにすべての主要操作を集約し、バーチャルトラックパッドで狙った場所を正確に選べます。</p>
+          </article>
+          <article class="principle-card">
+            <div class="principle-num">02</div>
+            <h3>買い切り・ローカル優先</h3>
+            <p>オフラインでも軽快に動作し、データは手元の端末またはご自身のクラウドへ。不要なアカウント登録や月額課金を押し付けません。</p>
+          </article>
+          <article class="principle-card">
+            <div class="principle-num">03</div>
+            <h3>普段のツールとそのまま連携</h3>
+            <p>Excel 形式や Google スプレッドシート、Microsoft 365、生成 AI など、日々の業務環境と無理なくつながります。</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <h2>Contact / お問い合わせ</h2>
-      <div class="card">
-        <p style="margin: 0 0 8px;">
-          For business inquiries, app support, or legal notices, please contact us via email:
-        </p>
-        <p style="margin: 0; font-size: 1.05rem; font-weight: 600;">
-          <a href="mailto:taiga.kato@tandw-llc.com">taiga.kato@tandw-llc.com</a>
-        </p>
+    <section id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-label">自社プロダクト</div>
+          <h2>Fino Office シリーズ</h2>
+          <p class="section-desc">
+            iPhone での表計算・資料修正・文書編集のストレスをなくす、バーチャルトラックパッド搭載のネイティブ iOS オフィスアプリ群です。
+          </p>
+        </div>
+
+        <div class="suite-feature">
+          <img class="suite-banner" src="./assets/fino-banner.png" alt="Fino Office アプリスイート">
+          <div class="suite-body">
+            <div class="suite-top">
+              <h3>Fino Office（iOS ネイティブスイート）</h3>
+              <span class="pill">4アプリ展開・買い切りモデル</span>
+            </div>
+            <p class="suite-desc">
+              スマートフォンでは難しかった細かいセル選択やオブジェクト配置を、画面下部の仮想トラックパッドと直感的なツールバーで解決します。
+            </p>
+
+            <div class="app-grid">
+              <div class="app-item">
+                <div class="app-badge badge-sheet">SH</div>
+                <div>
+                  <h4>FinoSheet <span class="mini-tag">主力アプリ</span></h4>
+                  <p>片手トラックパッドで操作する表計算アプリ。Excel 互換の数式・オートフィル、Google スプレッドシート・Microsoft 365 連携、AI 表編集に対応。</p>
+                </div>
+              </div>
+              <div class="app-item">
+                <div class="app-badge badge-slide">SL</div>
+                <div>
+                  <h4>FinoSlide</h4>
+                  <p>精密ポインタで図形やテキストをずれずに微調整できる、モバイル向けプレゼンテーション編集アプリ。</p>
+                </div>
+              </div>
+              <div class="app-item">
+                <div class="app-badge badge-pdf">PDF</div>
+                <div>
+                  <h4>FinoPDF</h4>
+                  <p>指で隠れずに注釈・テキスト配置・署名・結合分割まで素早く仕上げられる PDF 編集ツール。</p>
+                </div>
+              </div>
+              <div class="app-item">
+                <div class="app-badge badge-doc">DC</div>
+                <div>
+                  <h4>FinoDoc</h4>
+                  <p>正確なカーソル移動とアウトライン操作で、移動中の文書確認や赤入れを快適にするドキュメントアプリ。</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="suite-links">
+              <a href="https://finooffice.github.io/" target="_blank" rel="noopener">Fino Office 製品ページを見る →</a>
+              <a href="https://finooffice.github.io/support.html" target="_blank" rel="noopener">サポート</a>
+              <a href="https://finooffice.github.io/privacy-policy.html" target="_blank" rel="noopener">プライバシーポリシー</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <footer>
-      <div>&copy; 2026 T&amp;W LLC. All rights reserved.</div>
-      <div>
-        <a href="https://finooffice.github.io/privacy-policy.html">Privacy Policy</a> &nbsp;|&nbsp;
-        <a href="https://finooffice.github.io/support.html">Support</a>
+    <section id="business">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-label">事業内容</div>
+          <h2>展開している領域</h2>
+        </div>
+        <div class="grid-2">
+          <article class="service-card">
+            <h3>自社ソフトウェアの企画・開発・運営</h3>
+            <p>iOS ネイティブアプリおよび Web ツールを中心に、企画・UI 設計・実装・保守運営まで一貫して自社で手がけています。</p>
+          </article>
+          <article class="service-card">
+            <h3>デジタル業務改善・AI ワークフロー設計</h3>
+            <p>表計算・文書処理・クラウド連携の現場課題に合わせ、生成 AI と既存業務ツールを組み合わせた実用的な仕組みを設計・検証しています。</p>
+          </article>
+        </div>
       </div>
-    </footer>
-  </div>
+    </section>
+
+    <section id="company">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-label">会社概要</div>
+          <h2>法人情報</h2>
+        </div>
+        <div class="company-card">
+          <table class="company-table">
+            <tr>
+              <th>商号</th>
+              <td>T&amp;W合同会社</td>
+            </tr>
+            <tr>
+              <th>代表社員</th>
+              <td>加藤 大雅</td>
+            </tr>
+            <tr>
+              <th>設立</th>
+              <td>2025年11月</td>
+            </tr>
+            <tr>
+              <th>所在地</th>
+              <td>東京都千代田区</td>
+            </tr>
+            <tr>
+              <th>法人番号</th>
+              <td>6010003049383</td>
+            </tr>
+            <tr>
+              <th>事業内容</th>
+              <td>スマートフォン向け生産性アプリおよび Web ソフトウェアの企画・開発・運営</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-card">
+          <div>
+            <h3>お問い合わせ</h3>
+            <p>製品に関するご質問・取材・協業のご相談はメールにて承っております。</p>
+            <div class="copy-toast" id="copy-status" aria-live="polite"></div>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:taiga.kato@tandw-llc.com">メールで問い合わせる</a>
+            <button class="btn btn-secondary" type="button" id="copy-email">アドレスをコピー</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/tw-mark.svg" alt="">
+        <span>&copy; 2026 T&amp;W合同会社</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://finooffice.github.io/privacy-policy.html" target="_blank" rel="noopener">プライバシーポリシー</a>
+        <a href="https://finooffice.github.io/support.html" target="_blank" rel="noopener">サポート</a>
+        <a href="./en/" hreflang="en">English</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('copy-email').addEventListener('click', async () => {
+      const email = 'taiga.kato@tandw-llc.com';
+      const status = document.getElementById('copy-status');
+      try {
+        await navigator.clipboard.writeText(email);
+        status.textContent = 'コピーしました：' + email;
+      } catch {
+        status.textContent = email;
+      }
+    });
+  </script>
 </body>
 </html>
