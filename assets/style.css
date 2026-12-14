@@ -425,6 +425,27 @@ section:last-of-type {
   color: var(--ink-soft);
 }
 
+.focus-item.focus-wide {
+  grid-column: 1 / -1;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.focus-item a {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 2px;
+}
+
+.focus-item a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 /* Company table */
 .company-table {
   width: 100%;
