@@ -632,7 +632,7 @@
 </div>
 
 <script>
-const FORM_ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLScpRF4Etm0Sp1d2cdo7ABdTyXRjozuUqwvkrf4oKdbjf0Gkfg/formResponse";
+const FORM_ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLSd6uCcHBL-EWU4IXzRC1gTjqKQpHjcyFR5q1Glc2PkyJOReAQ/formResponse";
 const PDF_URL = "./marunage-guide-checklist25.pdf";
 
 document.getElementById("lead-form").addEventListener("submit", async function(e) {
@@ -647,9 +647,9 @@ document.getElementById("lead-form").addEventListener("submit", async function(e
   btn.textContent = "送信中...";
 
   const params = new URLSearchParams();
-  params.append("entry.1799756857", co);
-  params.append("entry.932745544", name);
-  params.append("entry.1933854442", mail);
+  params.append("entry.117311970", co);
+  params.append("entry.1616092459", name);
+  params.append("entry.441426340", mail);
 
   try {
     await fetch(FORM_ENDPOINT, {
